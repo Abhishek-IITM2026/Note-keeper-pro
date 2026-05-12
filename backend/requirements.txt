@@ -1,0 +1,10 @@
+
+Flask
+Flask-SQLAlchemy
+Flask-Security-Too
+Flask-Cors
+email-validator
+bcrypt
+passlib
+celery
+redis
